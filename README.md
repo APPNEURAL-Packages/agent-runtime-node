@@ -1,6 +1,6 @@
 # @appneural/agent-runtime-node
 
-Node.js runtime integration for AppNeural agents.
+Node.js runtime integration for APPNEURAL agents.
 
 ## Features
 - Model factory and provider support
