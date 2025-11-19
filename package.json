@@ -9,7 +9,7 @@
     "dev": "tsc -w -p tsconfig.json"
   },
   "dependencies": {
-    "@appneural/agent-core": "workspace:*",
+    "@appneural/agent-core": "^0.1.1",
     "openai": "^4.0.0",
     "@anthropic-ai/sdk": "^1.0.0",
     "node-fetch": "^3.3.2"
